@@ -5,7 +5,7 @@ summary: "it hasnt even been 6 months since the last one what the hell"
 categories:
   - Music Reviews
 image: posts/music-fashion-film-charli-xcx-review.jpg
-rating: 5
+rating: 6
 draft: false
 spotifyAlbum: "https://open.spotify.com/album/4bR7pd6TVS53l24qFV4wI8?si=92ab3ba0fc6e4c04"
 tracklist: Rock Music~6 | SS26~7 | Card Declined~6 | Camera~8 | 2007~8 | I’m Afraid~5 | Yeah~7 | Wink Wink~6 | Persona~7 | Magic Metal Montana~4 | No One Lasts Forever featuring David Cronenberg~5
